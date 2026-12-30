@@ -3,104 +3,47 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Creative Portfolio | Your Name</title>
+<meta name="theme-color" content="#090a0d">
+<meta name="description" content="Filmmaking, video editing, VFX, 2D animation and motion graphics portfolio.">
+<title>Your Name | Creative Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:#0b0b0d;color:#f5f5f5;font-family:Arial,sans-serif;line-height:1.6}
-nav{display:flex;justify-content:space-between;align-items:center;padding:24px 7%;border-bottom:1px solid #252529}
-.logo{font-weight:bold;letter-spacing:3px}
-nav a{color:#bbb;text-decoration:none;margin-left:22px;font-size:13px}
-nav a:hover{color:white}
-.hero{min-height:78vh;display:flex;flex-direction:column;justify-content:center;padding:90px 10%;background:radial-gradient(ellipse at 80% 40%,#28202a 0%,#0b0b0d 65%)}
-.tag{color:#c49a66;letter-spacing:4px;font-size:12px;text-transform:uppercase}
-h1{font-size:clamp(42px,8vw,88px);line-height:1.05;margin:25px 0;max-width:850px}
-h1 span{color:#c49a66}
-.hero p{color:#aaa;max-width:550px;font-size:17px}
-.btn{display:inline-block;margin-top:32px;padding:14px 25px;background:#c49a66;color:#111;text-decoration:none;font-weight:bold;font-size:13px}
-section{padding:85px 10%}
-.section-tag{color:#c49a66;font-size:12px;letter-spacing:3px;text-transform:uppercase}
-h2{font-size:clamp(30px,5vw,48px);margin:12px 0 35px}
-.intro{max-width:700px;color:#aaa;font-size:17px}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:35px}
-.skill{padding:28px;border:1px solid #29292e;background:#111114}
-.skill h3{margin-bottom:10px}
-.skill p{color:#999;font-size:14px}
-.works{background:#101013}
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.project{background:#18181d;border:1px solid #29292e;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end;padding:25px}
-.project small{color:#c49a66;letter-spacing:2px;text-transform:uppercase}
-.project h3{font-size:22px;margin:8px 0}
-.project p{color:#999;font-size:14px}
-.about{max-width:750px;color:#aaa}
-.contact{background:#171419;text-align:center}
-.contact p{color:#aaa}
-footer{padding:25px;text-align:center;color:#777;font-size:12px;border-top:1px solid #29292e}
-@media(max-width:600px){
-nav{padding:20px 5%;flex-wrap:wrap;gap:15px}
-nav a{margin-left:10px;font-size:11px}
-.hero{padding:75px 7%;min-height:70vh}
-section{padding:65px 7%}
-}
+:root{--bg:#090a0d;--panel:#111318;--text:#f3f0e9;--muted:#a0a1a8;--line:#292a30;--gold:#d5a66b;--gold2:#f0c58e}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1180px,89%);margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:13px;font-weight:800;letter-spacing:.2em}.brand span{color:var(--gold)}nav{display:flex;gap:28px;align-items:center}nav a{font:11px 'DM Mono',monospace;letter-spacing:.12em;color:#c0c0c4}nav a:hover{color:var(--gold2)}nav .contact-link{border:1px solid var(--gold);padding:10px 15px;color:var(--gold2)}
+.hero{min-height:590px;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;padding:75px 0 90px}.eyebrow,.kicker{font:11px 'DM Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}.eyebrow:before{content:"";display:inline-block;width:30px;height:1px;background:var(--gold);vertical-align:middle;margin-right:12px}
+h1{font-size:clamp(48px,7vw,86px);line-height:1;letter-spacing:-.07em;margin:25px 0}.gold{color:var(--gold)}.intro{max-width:490px;color:#b7b7bd;font-size:16px;line-height:1.85}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:14px 18px;background:var(--gold);color:#111;font:700 11px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase}.btn.outline{background:transparent;border:1px solid var(--line);color:var(--text)}
+.visual{height:420px;position:relative;overflow:hidden;border:1px solid #484039;background:radial-gradient(ellipse at 28% 42%,#9a7650 0%,transparent 30%),linear-gradient(120deg,#252832,#101217 55%,#493523)}.visual:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 15%,rgba(0,0,0,.5)),repeating-linear-gradient(135deg,transparent 0 25px,rgba(255,255,255,.025) 26px 27px)}.scene{position:absolute;inset:12% 10%;border:1px solid rgba(240,197,142,.65);transform:skew(-12deg)}.scene:before{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 20%,rgba(0,0,0,.8)),radial-gradient(ellipse at 50% 30%,#c38a4d,transparent 45%)}.scene:after{content:"FRAME\A BY\A FRAME";white-space:pre;position:absolute;right:5%;top:20%;font-size:clamp(32px,5vw,58px);line-height:.9;letter-spacing:-.08em;font-weight:800}.visual-label{position:absolute;bottom:18px;left:20px;font:10px 'DM Mono',monospace;letter-spacing:.16em;color:#f2d9b8}
+.ticker{border-block:1px solid var(--line);padding:17px 0;text-align:center;color:#c5c3c0;font:10px 'DM Mono',monospace;letter-spacing:.18em}.ticker b{color:var(--gold);padding:0 17px}
+section{padding:85px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:35px}.section-head h2,.about h2,.contact h2{font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-.06em;margin-top:12px}.section-head p{max-width:370px;color:var(--muted);font-size:13px}
+.services{display:grid;grid-template-columns:repeat(5,1fr);border-block:1px solid var(--line)}.service{padding:24px 16px 24px 0;border-right:1px solid var(--line)}.service:not(:first-child){padding-left:16px}.service:last-child{border:0}.service b{display:block;color:var(--gold);font:11px 'DM Mono',monospace;margin-bottom:24px}.service h3{font-size:15px;margin-bottom:8px}.service p{font-size:12px;color:var(--muted)}
+.work{background:#0e1014}.projects{display:grid;grid-template-columns:1.2fr .8fr;gap:17px}.project{min-height:270px;padding:23px;display:flex;align-items:end;position:relative;overflow:hidden;border:1px solid #353239;background:linear-gradient(135deg,#41424a,#15171d 60%,#745137)}.project:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.9),transparent 75%),radial-gradient(ellipse at 70% 20%,rgba(213,166,107,.35),transparent 45%)}.project:nth-child(2){background:linear-gradient(135deg,#4d5e69,#11151a 70%)}.project:nth-child(3){background:linear-gradient(135deg,#6d3d36,#151218 70%)}.project:nth-child(4){background:linear-gradient(135deg,#5b654a,#111318 70%)}.project.large{grid-row:span 2;min-height:557px}.project-content{position:relative}.project small{font:10px 'DM Mono',monospace;letter-spacing:.15em;color:var(--gold2);text-transform:uppercase}.project h3{font-size:24px;margin:7px 0}.project p{font-size:12px;color:#d0cdd0}
+.about-grid{display:grid;grid-template-columns:.6fr 1.4fr;gap:65px}.monogram{font-size:130px;font-weight:800;letter-spacing:-.1em;color:#252831;line-height:1}.about p{max-width:700px;color:var(--muted);font-size:14px;line-height:1.9;margin-top:22px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.tags span{border:1px solid var(--line);padding:7px 10px;color:#ccc;font:10px 'DM Mono',monospace}
+.contact{background:linear-gradient(110deg,#241c17,#111318);border-block:1px solid var(--line)}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.contact p{color:#bbb;margin-top:13px;font-size:13px}footer{padding:25px 0;color:#777;font:10px 'DM Mono',monospace;letter-spacing:.1em}.foot{display:flex;justify-content:space-between;gap:15px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0;gap:35px}.visual{height:330px}.services{grid-template-columns:repeat(2,1fr)}.service{border-bottom:1px solid var(--line);padding:20px 12px 20px 0}.service:not(:first-child){padding-left:0}.service:nth-child(even){padding-left:12px;border-right:0}.service b{margin-bottom:14px}.projects{grid-template-columns:1fr 1fr}.project.large{grid-row:auto;min-height:270px}.about-grid{grid-template-columns:1fr;gap:15px}.monogram{font-size:75px}.contact-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.wrap{width:90%}header{height:auto;min-height:70px;align-items:flex-start;padding:20px 0;gap:15px;flex-direction:column}nav{gap:14px;flex-wrap:wrap}nav a{font-size:9px}nav .contact-link{padding:6px 9px}.hero{padding:55px 0}.hero h1{font-size:54px}.visual{height:270px}.section-head{display:block}.section-head p{margin-top:15px}.services{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr}.project,.project.large{min-height:260px}.section-head h2,.about h2{font-size:39px}section{padding:68px 0}.foot{flex-direction:column}}
 </style>
 </head>
 <body>
-
-<nav>
-<div class="logo">YOUR NAME</div>
-<div>
-<a href="#work">WORK</a>
-<a href="#about">ABOUT</a>
-<a href="#contact">CONTACT</a>
+<div class="wrap">
+<header><a class="brand" href="#">YOUR <span>NAME</span></a><nav><a href="#services">EXPERTISE</a><a href="#work">SELECTED WORK</a><a href="#about">ABOUT</a><a class="contact-link" href="#contact">LET'S TALK ↗</a></nav></header>
+<main class="hero">
+<div><div class="eyebrow">Independent creative professional</div><h1>Crafting images.<br><span class="gold">Creating impact.</span></h1><p class="intro">Filmmaker, video editor, VFX artist, 2D animator and motion graphics designer. I turn ideas into visual experiences that move people.</p><div class="actions"><a class="btn" href="#work">Explore selected work ↗</a><a class="btn outline" href="#about">More about me +</a></div></div>
+<div class="visual"><div class="scene"></div><div class="visual-label">CREATIVE PORTFOLIO — 2026</div></div>
+</main>
 </div>
-</nav>
-
-<header class="hero">
-<div class="tag">Independent Creative Professional</div>
-<h1>Ideas brought to life through <span>visual storytelling.</span></h1>
-<p>Filmmaker, Video Editor, VFX Artist, 2D Animator and Motion Graphics Designer.</p>
-<a class="btn" href="#work">EXPLORE MY WORK ↗</a>
-</header>
-
-<section>
-<div class="section-tag">What I Do</div>
-<h2>Creative disciplines.</h2>
-<div class="skills">
-<div class="skill"><h3>01. Filmmaking</h3><p>Visual storytelling, cinematography and film production.</p></div>
-<div class="skill"><h3>02. Video Editing</h3><p>Editing and shaping footage into compelling stories.</p></div>
-<div class="skill"><h3>03. Visual Effects</h3><p>Visual effects, compositing and digital imagery.</p></div>
-<div class="skill"><h3>04. 2D Animation</h3><p>Bringing characters, illustrations and ideas to life.</p></div>
-<div class="skill"><h3>05. Motion Graphics</h3><p>Dynamic graphics, titles and animated visuals.</p></div>
+<div class="ticker">FILMMAKING <b>✳</b> VIDEO EDITING <b>✳</b> VISUAL EFFECTS <b>✳</b> 2D ANIMATION <b>✳</b> MOTION DESIGN</div>
+<div class="wrap">
+<section id="services"><div class="section-head"><div><div class="kicker">01 / What I do</div><h2>Creative expertise.</h2></div><p>From the first idea to the final frame, I bring together craft, technology and storytelling to create considered visual work.</p></div>
+<div class="services">
+<div class="service"><b>01</b><h3>Filmmaking</h3><p>Story development, production and cinematic visual storytelling.</p></div><div class="service"><b>02</b><h3>Video Editing</h3><p>Rhythm, pacing and narrative-driven post-production.</p></div><div class="service"><b>03</b><h3>Visual Effects</h3><p>Compositing, cleanup and seamless visual enhancement.</p></div><div class="service"><b>04</b><h3>2D Animation</h3><p>Expressive movement, character and visual narratives.</p></div><div class="service"><b>05</b><h3>Motion Graphics</h3><p>Design-led animation, titles and graphic systems.</p></div>
+</div></section>
 </div>
-</section>
-
-<section class="works" id="work">
-<div class="section-tag">Selected Projects</div>
-<h2>A selection of my work.</h2>
-<div class="projects">
-<div class="project"><small>Filmmaking</small><h3>Project One</h3><p>Replace with your film project and description.</p></div>
-<div class="project"><small>Video Editing</small><h3>Project Two</h3><p>Replace with your video editing project.</p></div>
-<div class="project"><small>Visual Effects</small><h3>Project Three</h3><p>Replace with your VFX project.</p></div>
-<div class="project"><small>2D Animation</small><h3>Project Four</h3><p>Replace with your animation project.</p></div>
-<div class="project"><small>Motion Graphics</small><h3>Project Five</h3><p>Replace with your motion graphics project.</p></div>
-<div class="project"><small>Documentary</small><h3>Project Six</h3><p>Replace with your documentary project.</p></div>
-</div>
-</section>
-
-<section id="about">
-<div class="section-tag">A Little About Me</div>
-<h2>The creative behind the work.</h2>
-<p class="about">I'm a filmmaker and visual creative passionate about transforming ideas into engaging visual experiences. My work spans filmmaking, video editing, visual effects, 2D animation and motion graphics. This portfolio is a collection of my creative projects and professional work.</p>
-</section>
-
-<section class="contact" id="contact">
-<div class="section-tag">Let's Work Together</div>
-<h2>Have a project in mind?</h2>
-<p>Get in touch to discuss collaborations and creative opportunities.</p>
-<a class="btn" href="mailto:YOUR-EMAIL@example.com">CONTACT ME ↗</a>
-</section>
-
-<footer>© 2026 YOUR NAME. All Rights Reserved.</footer>
-
+<section class="work" id="work"><div class="wrap"><div class="section-head"><div><div class="kicker">02 / Selected work</div><h2>Stories in every frame.</h2></div><p>A selection of films, edits, effects and animation. Your actual project thumbnails and video links will replace these placeholders.</p></div>
+<div class="projects"><a class="project large" href="#contact"><div class="project-content"><small>Documentary · Filmmaking</small><h3>Documentary Projects</h3><p>Real stories shaped with cinematic intention.</p></div></a><a class="project" href="#contact"><div class="project-content"><small>Post-production · VFX</small><h3>Visual Effects</h3><p>Invisible craft. Visible impact.</p></div></a><a class="project" href="#contact"><div class="project-content"><small>Animation · Motion Design</small><h3>Motion & Animation</h3><p>Ideas made kinetic through design and movement.</p></div></a><a class="project" href="#contact"><div class="project-content"><small>Commercial · Editing</small><h3>Commercial & Client Work</h3><p>Visual communication built to connect.</p></div></a></div></div></section>
+<div class="wrap"><section id="about"><div class="about-grid"><div class="monogram">K.</div><div class="about"><div class="kicker">03 / The creative</div><h2>Good visuals get attention. Great stories stay with you.</h2><p>I'm a filmmaker and visual creative working across video editing, visual effects, 2D animation and motion graphics. My approach combines visual craft with storytelling — building work that feels intentional, communicates clearly and leaves an impression. This portfolio brings those disciplines together in one place.</p><div class="tags"><span>FILMMAKING</span><span>POST-PRODUCTION</span><span>VFX</span><span>2D ANIMATION</span><span>MOTION DESIGN</span></div></div></div></section></div>
+<section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="kicker">04 / Start a conversation</div><h2>Have a story to tell?<br>Let's make it visual.</h2><p>For projects, collaborations and creative opportunities.</p></div><a class="btn" href="mailto:YOUR-EMAIL@example.com">Get in touch ↗</a></div></section>
+<div class="wrap"><footer><div class="foot"><span>© 2026 YOUR NAME. ALL RIGHTS RESERVED.</span><span>INDEPENDENT CREATIVE PORTFOLIO · NIGERIA</span></div></footer></div>
 </body>
 </html>
